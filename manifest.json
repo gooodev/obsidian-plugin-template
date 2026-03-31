@@ -1,0 +1,10 @@
+{
+  "id": "my-plugin",
+  "name": "My Plugin",
+  "description": "",
+  "author": "ryossk",
+  "authorUrl": "",
+  "version": "0.0.1",
+  "minAppVersion": "1.0.0",
+  "isDesktopOnly": false
+}
